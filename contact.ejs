@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include('partials/head') %>
+<body>
+
+<%- include('partials/nav') %>
+
+<section class="contact-section">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">get in touch</p>
+      <h2>Book a free demo class.</h2>
+      <p style="color:rgba(246,242,233,0.7); margin-top:14px;">Walk in, call, or fill the form — we'll confirm your slot within a day.</p>
+      <ul class="contact-info-list">
+        <li><span class="k">address</span><span class="v">GF-26, Hemisphere Galleria Market, Sector-27, Opposite Delta-I Metro Station, Greater Noida – 201310 (Landmark: 100 m from Gate 1, Delta 1 Metro Station)</span></li>
+        <li><span class="k">phone</span><span class="v">+91 92665 34477 &nbsp;/&nbsp; +91 93554 73472</span></li>
+        <li><span class="k">email</span><span class="v">info@bhupendraclasses.com</span></li>
+        <li><span class="k">hours</span><span class="v">Mon – Sat, 9:00 AM – 7:30 PM</span></li>
+      </ul>
+    </div>
+
+    <form class="enroll" id="enrollForm">
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" required>
+      </div>
+      <div class="field">
+        <label for="course">Subject / stream interested in</label>
+        <select id="course" name="course" required>
+          <option value="" disabled selected>Select a subject or stream</option>
+          <option>Foundation Program (Class 1–10)</option>
+          <option>Non-Medical (Class 11–12)</option>
+          <option>Medical (Class 11–12)</option>
+          <option>Commerce (Class 11–12)</option>
+          <option>Humanities (Class 11–12)</option>
+          <option>Information Technology (Elective)</option>
+          <option>Artificial Intelligence (Elective)</option>
+          <option>Physical Education (Elective)</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" id="submitBtn">Request a demo slot</button>
+      <p class="form-note" id="formNote">Submissions go to our enrollment team — we'll call you back within a day.</p>
+    </form>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
+<script src="/js/enroll.js"></script>
+</body>
+</html>
